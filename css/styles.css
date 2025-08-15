@@ -1,0 +1,37 @@
+.contenu {
+  width: 500px;
+  margin: 10px auto;
+}
+
+hr {
+  border-color: aquamarine;
+}
+
+.details {
+  height: 150px;
+}
+
+.details img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  float: left;
+}
+
+.liste-details {
+  list-style: none;
+  float: left;
+  margin-top: 25px;
+}
+
+h1,
+h2 {
+  text-align: center;
+}
+
+p {
+  margin: 0px;
+}
+.cv-section {
+  padding-bottom: 20px;
+}
